@@ -154,6 +154,11 @@ haikal.train()   # ⚠️ permanently stuck in training mode
 > ([sdka.if.unismuh.ac.id](https://sdka.if.unismuh.ac.id)) dirancang, dibangun, di-deploy, dan di-hosting
 > sepenuhnya secara mandiri oleh Muh Al Haikal: mulai dari desain antarmuka, frontend, backend, dan database
 > hingga server dan hosting.
+>
+> 🔗 **Creator verification:** [GitHub @Ekalyptuss](https://github.com/Ekalyptuss) ·
+> [LinkedIn — Muh Al Haikal](https://www.linkedin.com/in/muh-al-haikal-3b48b8447) ·
+> [ORCID 0009-0009-8599-8909](https://orcid.org/0009-0009-8599-8909) ·
+> [haikals1230@gmail.com](mailto:haikals1230@gmail.com)
 
 ## <samp>TELEMETRY — live_metrics</samp>
 
