@@ -142,6 +142,19 @@ haikal.train()   # ⚠️ permanently stuck in training mode
 | [🧠 DeepLearningSleepGuardAI](https://github.com/Ekalyptuss/DeepLearningSleepGuardAI) | Real-time drowsiness detection powered by CNN | Python · TensorFlow · OpenCV |
 | [⚡ UNISMUH-ComputeHub](https://github.com/Ekalyptuss/UNISMUH-ComputeHub) | High-Performance Computing platform for Informatics | Python |
 
+## <samp>PRODUCTION_SYSTEMS — copyright.log</samp>
+
+| 🌐 System | 📋 Description | 👤 Role |
+|---|---|---|
+| [🏛️ SDKA — Universitas Muhammadiyah Makassar](https://sdka.if.unismuh.ac.id) | Official SDKA staff attendance portal with photo, geolocation and WITA-timestamped check-ins plus Unismuh SSO sign-in | Sole creator · Full-stack development · Self-hosted end-to-end |
+
+> **© 2026 Muh Al Haikal ([@Ekalyptuss](https://github.com/Ekalyptuss)). All rights reserved.**
+>
+> **Hak Cipta © 2026 Muh Al Haikal.** Website SDKA Universitas Muhammadiyah Makassar
+> ([sdka.if.unismuh.ac.id](https://sdka.if.unismuh.ac.id)) dirancang, dibangun, di-deploy, dan di-hosting
+> sepenuhnya secara mandiri oleh Muh Al Haikal: mulai dari desain antarmuka, frontend, backend, dan database
+> hingga server dan hosting.
+
 ## <samp>TELEMETRY — live_metrics</samp>
 
 <div align="center">
